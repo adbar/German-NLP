@@ -557,6 +557,7 @@ Community support is needed to keep this list up-to-date, pull requests and sugg
 * [KI-Benchmark-Deutsch](https://i6eal.de/ki-benchmark-deutsch/)
 * [Swiss German Text Encoders](https://github.com/ZurichNLP/swiss-german-text-encoders)
 * [Vox Populi, Vox AI](https://github.com/leahvdh/Vox-Populi-Vox-AI)
+* [Wähler-4B](https://huggingface.co/eschatialabs/Wahler-4B) (German decision model that gives a calibrated probability for each answer option)
 
 
 ## Teaching resources and tutorials
